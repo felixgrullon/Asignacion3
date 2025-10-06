@@ -1,0 +1,16 @@
+¿Sabías que...?
+
+1. Python fue nombrado en honor al grupo de comedia británico *Monty Python*, no por la serpiente.
+
+2. Puedes intercambiar valores entre variables sin usar una variable temporal:
+     a, b = b, a
+
+3. El símbolo de subrayado "_" tiene varios usos especiales en Python, por ejemplo:
+     - Para ignorar valores: x, _ = (1, 2)
+     - En el intérprete, "_" guarda el último resultado.
+
+4. Python permite crear listas en una sola línea con *list comprehensions*, como:
+     cuadrados = [x**2 for x in range(10)]
+
+5. El Zen de Python (import this) muestra principios filosóficos del lenguaje, como:
+     "Beautiful is better than ugly."
